@@ -1,4 +1,4 @@
-# The Coven
+# Atlanta Coven
 
 > Learn. Make. Share. Grow together.
 
@@ -9,6 +9,6 @@
 | Repository | Description |
 | --- | --- |
 | [coven-platform](https://github.com/atlantacoven/coven-platform) | The community platform: the atlantacoven.org website (Hugo), the member backend (Go), the member app (Flutter), and the firmware for the NFC door lock. |
-| [openscad-rack-10](https://github.com/atlantacoven/openscad-rack-10) | An OpenSCAD version of MRP's 10" server rack. |
+| [openscad-rack-10](https://github.com/atlantacoven/openscad-rack-10) | An OpenSCAD version of MRP's 10" server rack.  Used to build the server rack in the maker space. |
 
 Contributions are welcome. Open an issue or a pull request, or write to [hello@atlantacoven.org](mailto:hello@atlantacoven.org).
